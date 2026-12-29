@@ -1,0 +1,13 @@
+# Example voice-note transcripts (fictional). Paste any line into:
+#   sadak-mitra classify --text "<line>"
+# or store it with:
+#   sadak-mitra add --source voice_transcript --text "<line>"
+
+school ke paas sadak par bahut bada gaddha hai, bacche gir sakte hain, turant theek karo
+स्कूल के पास सड़क पर गड्ढा है, कल एक आदमी गिर गया
+ବଜାର ପାଖରେ ରାସ୍ତାରେ ପାଣି ଜମିଛି, ବର୍ଷା ହେଲେ ଗାଡ଼ି ଅଟକିଯାଏ
+bus stand paakhare street light jaluni, sandhya re bahut andhara achi
+चौराहे पर उल्टी दिशा में गाड़ी आती है, रोज़ दुर्घटना का डर रहता है
+hospital ke saamne signal kharab hai, signal kaam nahi kar raha
+Traffic jam every day near the market crossing in the evening
+Dangerous crossing near the school, no zebra crossing, children cross here daily

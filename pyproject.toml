@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sadak-mitra"
+version = "0.1.0"
+description = "Voice-first road-problem reporting toolkit for India (Hindi/Odia/English): offline classification, duplicate clustering, priority queue, GeoJSON/CSV export, bilingual complaint letters and a static dashboard."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "SamBuildsIndia" }]
+keywords = ["civic-tech", "road-safety", "hindi", "odia", "india", "open-source"]
+dependencies = []
+
+[project.scripts]
+sadak-mitra = "sadak_mitra.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

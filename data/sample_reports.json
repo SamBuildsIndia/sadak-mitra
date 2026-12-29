@@ -1,0 +1,542 @@
+{
+  "note": "FICTIONAL sample reports for demo/testing only. Locations are generic and invented; not real complaints.",
+  "reports": [
+    {
+      "description": "[SAMPLE] school ke paas sadak par bahut bada gaddha hai, bacche gir sakte hain, turant theek karo",
+      "category": "pothole",
+      "severity_score": 77,
+      "severity_label": "high",
+      "location_name": "SAMPLE - Near Govt School, Example Chowk (fictional)",
+      "latitude": 19.733,
+      "longitude": 84.833,
+      "timestamp": "2026-12-20T08:30:00+05:30",
+      "status": "new",
+      "source": "voice_transcript",
+      "language": "hinglish",
+      "id": "SM-SAMPLE01",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "pothole",
+        "confidence": 1.0,
+        "language": "hinglish",
+        "severity_score": 77,
+        "severity_label": "high",
+        "matched_keywords": [
+          "gaddha"
+        ],
+        "location_hints": [
+          "school"
+        ],
+        "time_hints": [],
+        "vulnerable_location": true,
+        "explanation": [
+          "category 'pothole' from keywords: gaddha",
+          "base severity 45 for 'pothole'",
+          "+10: urgent wording ('turant')",
+          "+10: described as very large ('bahut bada')",
+          "+12: near school/hospital/children/elderly or bus stand"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] स्कूल के पास सड़क पर गड्ढा है, कल एक आदमी गिर गया",
+      "category": "pothole",
+      "severity_score": 77,
+      "severity_label": "high",
+      "location_name": "SAMPLE - Near Govt School, Example Chowk (fictional)",
+      "latitude": 19.7334,
+      "longitude": 84.8333,
+      "timestamp": "2026-12-21T09:10:00+05:30",
+      "status": "verified",
+      "source": "voice_transcript",
+      "language": "hi",
+      "id": "SM-SAMPLE02",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "pothole",
+        "confidence": 1.0,
+        "language": "hi",
+        "severity_score": 77,
+        "severity_label": "high",
+        "matched_keywords": [
+          "गड्ढा",
+          "सड़क पर गड्ढा"
+        ],
+        "location_hints": [
+          "स्कूल"
+        ],
+        "time_hints": [
+          "कल"
+        ],
+        "vulnerable_location": true,
+        "explanation": [
+          "category 'pothole' from keywords: गड्ढा, सड़क पर गड्ढा",
+          "base severity 45 for 'pothole'",
+          "+20: someone fell ('गिर गया')",
+          "+12: near school/hospital/children/elderly or bus stand"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] Big pothole near the school gate, dangerous for children every day",
+      "category": "pothole",
+      "severity_score": 80,
+      "severity_label": "critical",
+      "location_name": "SAMPLE - School gate, Example Chowk (fictional)",
+      "latitude": 19.7332,
+      "longitude": 84.8328,
+      "timestamp": "2026-12-22T07:45:00+05:30",
+      "status": "new",
+      "source": "text",
+      "language": "en",
+      "id": "SM-SAMPLE03",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "pothole",
+        "confidence": 1.0,
+        "language": "en",
+        "severity_score": 80,
+        "severity_label": "critical",
+        "matched_keywords": [
+          "pothole"
+        ],
+        "location_hints": [
+          "school gate",
+          "Big pothole near the school"
+        ],
+        "time_hints": [],
+        "vulnerable_location": true,
+        "explanation": [
+          "category 'pothole' from keywords: pothole",
+          "base severity 45 for 'pothole'",
+          "+15: described as dangerous ('dangerous')",
+          "+8: happens daily ('every day')",
+          "+12: near school/hospital/children/elderly or bus stand"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] ବଜାର ପାଖରେ ରାସ୍ତାରେ ପାଣି ଜମିଛି, ବର୍ଷା ହେଲେ ଗାଡ଼ି ଅଟକିଯାଏ",
+      "category": "waterlogging",
+      "severity_score": 48,
+      "severity_label": "medium",
+      "location_name": "SAMPLE - Near Daily Market (fictional)",
+      "latitude": 19.74,
+      "longitude": 84.84,
+      "timestamp": "2026-12-21T18:20:00+05:30",
+      "status": "new",
+      "source": "voice_transcript",
+      "language": "or",
+      "id": "SM-SAMPLE04",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "waterlogging",
+        "confidence": 1.0,
+        "language": "or",
+        "severity_score": 48,
+        "severity_label": "medium",
+        "matched_keywords": [
+          "ପାଣି ଜମିଛି"
+        ],
+        "location_hints": [
+          "ବଜାର"
+        ],
+        "time_hints": [],
+        "vulnerable_location": false,
+        "explanation": [
+          "category 'waterlogging' from keywords: ପାଣି ଜମିଛି",
+          "base severity 40 for 'waterlogging'",
+          "+8: rain makes it worse ('ବର୍ଷା')"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] bus stand paakhare street light jaluni, sandhya re bahut andhara achi",
+      "category": "streetlight",
+      "severity_score": 42,
+      "severity_label": "medium",
+      "location_name": "SAMPLE - Near Bus Stand (fictional)",
+      "latitude": 19.745,
+      "longitude": 84.845,
+      "timestamp": "2026-12-22T19:05:00+05:30",
+      "status": "new",
+      "source": "voice_transcript",
+      "language": "mixed",
+      "id": "SM-SAMPLE05",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "streetlight",
+        "confidence": 1.0,
+        "language": "mixed",
+        "severity_score": 42,
+        "severity_label": "medium",
+        "matched_keywords": [
+          "street light",
+          "street light jaluni",
+          "light jaluni",
+          "andhara achi"
+        ],
+        "location_hints": [
+          "bus stand"
+        ],
+        "time_hints": [
+          "sandhya"
+        ],
+        "vulnerable_location": true,
+        "explanation": [
+          "category 'streetlight' from keywords: street light, street light jaluni, light jaluni, andhara achi",
+          "base severity 30 for 'streetlight'",
+          "+12: near school/hospital/children/elderly or bus stand"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] चौराहे पर उल्टी दिशा में गाड़ी आती है, रोज़ दुर्घटना का डर रहता है",
+      "category": "wrong_side_driving",
+      "severity_score": 88,
+      "severity_label": "critical",
+      "location_name": "SAMPLE - Example Chauraha (fictional)",
+      "latitude": 19.75,
+      "longitude": 84.85,
+      "timestamp": "2026-12-23T10:00:00+05:30",
+      "status": "verified",
+      "source": "text",
+      "language": "hi",
+      "id": "SM-SAMPLE06",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "wrong_side_driving",
+        "confidence": 1.0,
+        "language": "hi",
+        "severity_score": 88,
+        "severity_label": "critical",
+        "matched_keywords": [
+          "उल्टी दिशा में गाड़ी"
+        ],
+        "location_hints": [],
+        "time_hints": [],
+        "vulnerable_location": false,
+        "explanation": [
+          "category 'wrong_side_driving' from keywords: उल्टी दिशा में गाड़ी",
+          "base severity 55 for 'wrong_side_driving'",
+          "+25: accident mentioned ('दुर्घटना')",
+          "+8: happens daily ('रोज़')"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] Traffic jam every day near the market crossing in the evening, vehicles stuck for 30 minutes",
+      "category": "traffic_jam",
+      "severity_score": 38,
+      "severity_label": "low",
+      "location_name": "SAMPLE - Market crossing (fictional)",
+      "latitude": 19.7405,
+      "longitude": 84.8405,
+      "timestamp": "2026-12-23T18:40:00+05:30",
+      "status": "new",
+      "source": "text",
+      "language": "en",
+      "id": "SM-SAMPLE07",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "traffic_jam",
+        "confidence": 1.0,
+        "language": "en",
+        "severity_score": 38,
+        "severity_label": "low",
+        "matched_keywords": [
+          "traffic jam",
+          "vehicles stuck"
+        ],
+        "location_hints": [
+          "market crossing in the evening",
+          "Traffic jam every day near the market"
+        ],
+        "time_hints": [
+          "evening"
+        ],
+        "vulnerable_location": false,
+        "explanation": [
+          "category 'traffic_jam' from keywords: traffic jam, vehicles stuck",
+          "base severity 30 for 'traffic_jam'",
+          "+8: happens daily ('every day')"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] hospital ke saamne signal kharab hai, signal kaam nahi kar raha, turant dekho",
+      "category": "broken_signal",
+      "severity_score": 67,
+      "severity_label": "high",
+      "location_name": "SAMPLE - Opposite District Hospital gate (fictional)",
+      "latitude": 19.755,
+      "longitude": 84.855,
+      "timestamp": "2026-12-24T11:15:00+05:30",
+      "status": "reported",
+      "source": "voice_transcript",
+      "language": "hinglish",
+      "id": "SM-SAMPLE08",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "broken_signal",
+        "confidence": 1.0,
+        "language": "hinglish",
+        "severity_score": 67,
+        "severity_label": "high",
+        "matched_keywords": [
+          "signal kharab hai",
+          "signal kaam nahi kar raha"
+        ],
+        "location_hints": [
+          "hospital"
+        ],
+        "time_hints": [],
+        "vulnerable_location": true,
+        "explanation": [
+          "category 'broken_signal' from keywords: signal kharab hai, signal kaam nahi kar raha",
+          "base severity 45 for 'broken_signal'",
+          "+10: urgent wording ('turant')",
+          "+12: near school/hospital/children/elderly or bus stand"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] ରାସ୍ତାରେ ଅଳିଆ ଗଦା ହୋଇଛି, ଗାଡ଼ି ଯିବାକୁ ଜାଗା ନାହିଁ",
+      "category": "garbage_blocking_road",
+      "severity_score": 25,
+      "severity_label": "low",
+      "location_name": "SAMPLE - Old Town lane entrance (fictional)",
+      "latitude": 19.76,
+      "longitude": 84.86,
+      "timestamp": "2026-12-24T08:00:00+05:30",
+      "status": "new",
+      "source": "text",
+      "language": "or",
+      "id": "SM-SAMPLE09",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "garbage_blocking_road",
+        "confidence": 1.0,
+        "language": "or",
+        "severity_score": 25,
+        "severity_label": "low",
+        "matched_keywords": [
+          "ରାସ୍ତାରେ ଅଳିଆ",
+          "ଅଳିଆ ଗଦା"
+        ],
+        "location_hints": [],
+        "time_hints": [],
+        "vulnerable_location": false,
+        "explanation": [
+          "category 'garbage_blocking_road' from keywords: ରାସ୍ତାରେ ଅଳିଆ, ଅଳିଆ ଗଦା",
+          "base severity 25 for 'garbage_blocking_road'"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] Dangerous crossing near the school, no zebra crossing, children cross here daily",
+      "category": "dangerous_crossing",
+      "severity_score": 90,
+      "severity_label": "critical",
+      "location_name": "SAMPLE - School crossing, Main Road (fictional)",
+      "latitude": 19.765,
+      "longitude": 84.865,
+      "timestamp": "2026-12-25T08:10:00+05:30",
+      "status": "new",
+      "source": "text",
+      "language": "en",
+      "id": "SM-SAMPLE10",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "dangerous_crossing",
+        "confidence": 1.0,
+        "language": "en",
+        "severity_score": 90,
+        "severity_label": "critical",
+        "matched_keywords": [
+          "dangerous crossing",
+          "no zebra crossing"
+        ],
+        "location_hints": [
+          "school",
+          "Dangerous crossing",
+          "near the school",
+          "no zebra crossing"
+        ],
+        "time_hints": [],
+        "vulnerable_location": true,
+        "explanation": [
+          "category 'dangerous_crossing' from keywords: dangerous crossing, no zebra crossing",
+          "base severity 55 for 'dangerous_crossing'",
+          "+15: described as dangerous ('dangerous')",
+          "+8: happens daily ('daily')",
+          "+12: near school/hospital/children/elderly or bus stand"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] बारिश के बाद सड़क टूट गई है, टूटी सड़क पर गाड़ी चलाना मुश्किल है",
+      "category": "broken_road",
+      "severity_score": 48,
+      "severity_label": "medium",
+      "location_name": "SAMPLE - River bridge approach road (fictional)",
+      "latitude": 19.77,
+      "longitude": 84.87,
+      "timestamp": "2026-12-25T16:30:00+05:30",
+      "status": "new",
+      "source": "voice_transcript",
+      "language": "hi",
+      "id": "SM-SAMPLE11",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "broken_road",
+        "confidence": 1.0,
+        "language": "hi",
+        "severity_score": 48,
+        "severity_label": "medium",
+        "matched_keywords": [
+          "टूटी सड़क",
+          "सड़क टूट गई"
+        ],
+        "location_hints": [],
+        "time_hints": [],
+        "vulnerable_location": false,
+        "explanation": [
+          "category 'broken_road' from keywords: टूटी सड़क, सड़क टूट गई",
+          "base severity 40 for 'broken_road'",
+          "+8: rain makes it worse ('बारिश')"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    },
+    {
+      "description": "[SAMPLE] street light nahi jal rahi thi, ab theek ho gayi hai",
+      "category": "streetlight",
+      "severity_score": 30,
+      "severity_label": "low",
+      "location_name": "SAMPLE - Temple street (fictional)",
+      "latitude": 19.775,
+      "longitude": 84.875,
+      "timestamp": "2026-12-10T20:00:00+05:30",
+      "status": "resolved",
+      "source": "text",
+      "language": "hinglish",
+      "id": "SM-SAMPLE12",
+      "evidence_checklist": [
+        "photo_or_video_of_problem",
+        "wide_shot_showing_road_context",
+        "nearby_landmark_visible",
+        "faces_and_number_plates_blurred"
+      ],
+      "evidence_attached": [],
+      "classification": {
+        "category": "streetlight",
+        "confidence": 1.0,
+        "language": "hinglish",
+        "severity_score": 30,
+        "severity_label": "low",
+        "matched_keywords": [
+          "street light",
+          "street light nahi jal rahi",
+          "light nahi jal rahi"
+        ],
+        "location_hints": [],
+        "time_hints": [],
+        "vulnerable_location": false,
+        "explanation": [
+          "category 'streetlight' from keywords: street light, street light nahi jal rahi, light nahi jal rahi",
+          "base severity 30 for 'streetlight'"
+        ]
+      },
+      "duplicate_count": 1,
+      "is_sample": true
+    }
+  ]
+}
